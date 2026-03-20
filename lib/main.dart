@@ -1,5 +1,7 @@
+import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter/foundation.dart';
 
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -22,6 +24,25 @@ Future<void> main() async {
     options: DefaultFirebaseOptions.currentPlatform,
   );
 
+  /// Push notification only for mobile
+  if (!kIsWeb) {
+
+    await FirebaseMessaging.instance.requestPermission();
+
+    await FirebaseMessaging.instance.subscribeToTopic("chat");
+
+    String? token = await FirebaseMessaging.instance.getToken();
+    print("FCM TOKEN: $token");
+
+    FirebaseMessaging.onMessage.listen((RemoteMessage message) {
+
+      print("New notification received");
+      print(message.notification?.title);
+      print(message.notification?.body);
+
+    });
+  }
+
   runApp(const MyApp());
 }
 
@@ -36,8 +57,6 @@ class MyApp extends StatelessWidget {
 
       providers: [
 
-   
-
         BlocProvider(
           create: (_) => AuthBloc(
             AuthRepositoryImpl(
@@ -45,8 +64,6 @@ class MyApp extends StatelessWidget {
             ),
           ),
         ),
-
-      
 
         BlocProvider(
           create: (_) => ChatBloc(

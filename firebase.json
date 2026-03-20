@@ -1,1 +1,71 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"chat-app-23313","appId":"1:689220968189:android:acff14de5b4d7d75d76894","fileOutput":"android/app/google-services.json"}},"ios":{"default":{"projectId":"chat-app-23313","appId":"1:689220968189:ios:37ca6bc9b63bcdf2d76894","uploadDebugSymbols":false,"fileOutput":"ios/Runner/GoogleService-Info.plist"}},"macos":{"default":{"projectId":"chat-app-23313","appId":"1:689220968189:ios:37ca6bc9b63bcdf2d76894","uploadDebugSymbols":false,"fileOutput":"macos/Runner/GoogleService-Info.plist"}},"dart":{"lib/firebase_options.dart":{"projectId":"chat-app-23313","configurations":{"android":"1:689220968189:android:acff14de5b4d7d75d76894","ios":"1:689220968189:ios:37ca6bc9b63bcdf2d76894","macos":"1:689220968189:ios:37ca6bc9b63bcdf2d76894","web":"1:689220968189:web:f96dd124cb165cebd76894","windows":"1:689220968189:web:ed3f67e36521472fd76894"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chat-app-23313",
+          "appId": "1:689220968189:android:acff14de5b4d7d75d76894",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "chat-app-23313",
+          "appId": "1:689220968189:ios:37ca6bc9b63bcdf2d76894",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "chat-app-23313",
+          "appId": "1:689220968189:ios:37ca6bc9b63bcdf2d76894",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chat-app-23313",
+          "configurations": {
+            "android": "1:689220968189:android:acff14de5b4d7d75d76894",
+            "ios": "1:689220968189:ios:37ca6bc9b63bcdf2d76894",
+            "macos": "1:689220968189:ios:37ca6bc9b63bcdf2d76894",
+            "web": "1:689220968189:web:f96dd124cb165cebd76894",
+            "windows": "1:689220968189:web:ed3f67e36521472fd76894"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    },
+    {
+      "source": "y",
+      "codebase": "y",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
