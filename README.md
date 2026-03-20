@@ -82,8 +82,5 @@ flutter pub get
 
 ## 📸 Screenshots
 
-### 🔐 Authentication
-![Auth Screen](assets/images/auth.png)
-
-### 💬 Chat Screen
-![Chat Screen](assets/images/message.png)
+ <img src="assets/images/auth.png" width="300"/>
+<img src="assets/images/message.png" width="300"/>
